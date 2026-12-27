@@ -1,0 +1,12 @@
+{
+  "orders": 6000,
+  "revenue_usd": 751798.24,
+  "profit_usd": 299823.26,
+  "margin_pct": 39.9,
+  "units": 10131,
+  "avg_order_usd": 125.3,
+  "top_category": "Electronics",
+  "online_share_pct": 68.7,
+  "stockout_rate_pct": 6.2,
+  "synthetic": true
+}
